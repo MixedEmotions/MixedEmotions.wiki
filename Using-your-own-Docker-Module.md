@@ -21,13 +21,15 @@ In the marathon configuration a "container" field, like this:
           "image": "mixedemotions/10_entity_linking_nuig",
           "network": "BRIDGE",
           "portMappings": [
-            { "containerPort": 5000, "hostPort": 0, "servicePort": 9002, "protocol": "tcp" }
+            { "containerPort": 5000, "hostPort": 0, "servicePort": 0, "protocol": "tcp" }
           ]
         }
       }
 
 The configuration "containerPort" is the exposed port, where the application is running inside the container
-With "hostPort": 0, we indicate marathon to map a random port to the containerPort. The "servicePort" must be unique for each module.
+With "hostPort": 0, we indicate marathon to map a random port to the containerPort. The "servicePort" must be unique for each module or 0 to be assigned randomly.
+
+There are some applications that will be bind automatically to the hostPort. In those you can set containerPort to 0.
 
 A full configuration example:
 
@@ -43,7 +45,7 @@ A full configuration example:
           "image": "mixedemotions/10_entity_linking_nuig",
           "network": "BRIDGE",
           "portMappings": [
-            { "containerPort": 5000, "hostPort": 0, "servicePort": 9002, "protocol": "tcp" }
+            { "containerPort": 5000, "hostPort": 0, "servicePort": 0, "protocol": "tcp" }
           ]
         }
       }
