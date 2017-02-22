@@ -6,4 +6,4 @@ Welcome to the MixedEmotions wiki!
 
 [Using your own Docker module] (https://github.com/MixedEmotions/MixedEmotions/wiki/Using-your-own-Docker-Module)
 
-[Installation Manual](/Installation-Manual)
+[Installation Manual](/MixedEmotions/MixedEmotions/wiki/Installation-Manual)
