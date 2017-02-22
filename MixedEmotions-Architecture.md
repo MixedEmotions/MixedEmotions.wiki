@@ -1,4 +1,4 @@
-# MixedEmotions Architecture
+# Architecture overview
 
 Due to its Toolbox nature and the use of Docker container, modules from MixedEmotions can be added to a myriad of other architectures. However, MixedEmotions has been tested using a Mesos based architecture. Here is the full diagram of MixedEmotions architecture as a Platform.
 
