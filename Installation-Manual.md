@@ -7,11 +7,20 @@ However, in case you need a Big Data platform, here is the installation instruct
 ## Docker
 Docker is the only required service for running MixedEmotions' modules. The MixedEmotions platform has been tested with Docker 1.7.1. Go to the [Docker](https://docs.docker.com/engine/installation/linux/) page for more information.
 
+## Zookeeper
+Zookeeper is used by many of the components of the platform (and is a very usual component in Big Data architectures). MixedEmotions was tested using zookeeper 3.4.6. More information about zookeeper can be found in its [page](https://zookeeper.apache.org/).
+
 ## Mesos
 MixedEmotions has been tested using Mesos 0.22.1. You can find more information about Mesos installation here (http://mesos.apache.org/downloads/)
 
 ## Marathon
-Marathon has been the container manager of choice for the MixedEmotions' platform. The platform has been tested using Marathon 0.10.1. More information about Marathon can be found in its [page](http://mesosphere.github.io/marathon/)
+Marathon has been the container manager of choice for the MixedEmotions' platform. The platform has been tested using Marathon 0.10.1. More information about Marathon can be found in its [page](http://mesosphere.github.io/marathon/).
+
+For running Marathon this command can be used:
+
+    nohup bin/start --master zk://zkserver1:2181,zkserver2:2181,zkserver3:2181/mesos --zk zk://zkserver1:2181,zkserver2:2181,zkserver3:2181/marathon --task_launch_timeout 300000 &
+
+Where **zkserver** stands for the appropriate zookeeper servers.
 
 ## Mesos-DNS
 Mesos-DNS is the discovery service used in the MixedEmotions' platform for retrieving the docker modules ip and ports. Mesos-DNS is usually run directly by Marathon as a Marathon service. An example configuration for launching Mesos-DNS in marathon can be found in MixedEmotions' [Marathon configurations repository](https://github.com/MixedEmotions/marathon_configurations/blob/master/mesos-dns.json).
