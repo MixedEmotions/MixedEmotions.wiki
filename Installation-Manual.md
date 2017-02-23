@@ -57,7 +57,21 @@ The response should look like:
     ]
 
 ## Docker in Mesos
+For using Docker in Mesos, it is necessary to make a couple changes on the Mesos configuration. Add these lines to **mesos-slave-env.sh**.
+
+    export MESOS_containerizers=docker,mesos
+    export MESOS_execution_registration_timeout=5mins
+
+Alternatively these params can be passed as arguments during runtime. 
+
+More information [here](http://mesos.apache.org/documentation/latest/docker-containerizer/).
+
 
 ## Elasticsearch
 
+Elasticsearch is the recommended indexer to store the results produced by the MixedEmotions platform. It is necessary to run Kibi as a visualization tool. MixedEmotions platform was tested using Elasticsearch 2.3.5. More information in its [page](https://www.elastic.co/downloads/elasticsearch)
+
 ## Kibi
+
+Kibi is a Kibana fork with added Linked Data and Visualization capabilities. For installation instructions go to its [home page](https://siren.solutions/kibi/).
+
