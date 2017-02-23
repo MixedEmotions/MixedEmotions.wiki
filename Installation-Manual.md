@@ -36,6 +36,15 @@ To check if it Mesos-DNS is working, do `dig @localhost google.com`.
 
 Also, try to access Mesos-DNS REST interface, usually in port 8123. The url must be: `http://localhost:8123/v1/services/_mesos-dns._tcp.marathon.mesos`
 
+The response should look like:
+    [
+      {
+       "service": "_mesos-dns._tcp.marathon.mesos",
+       "host": "mesos-dns-ib9gc-s0.marathon.slave.mesos.",
+       "ip": "192.168.1.12",
+       "port": "31941"
+      }
+    ]
 
 ## Docker in Mesos
 
