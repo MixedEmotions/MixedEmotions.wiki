@@ -32,5 +32,12 @@ Another possible problem is that the service has not enough RAM to function. To 
 If the service still does not run properly, check out the logs. Start with the Marathon logs, and then check the Mesos logs for errors.
 
 
+# Running a Pipeline
 
+For running a pipeline MixedEmotions offers a custom [Orchestrator](https://github.com/MixedEmotions/Orchestrator) that can be used easily within the MixedEmotions Platform.
 
+The platform also offers a [project Manager](https://github.com/MixedEmotions/projectManager) that can be used to easily create a periodic analysis of Tweets retrieved by the MixedEmotions' twitter crawler.
+
+# Visualizing the Results
+
+If using Elasticsearch for persisting results, [Kibi](https://github.com/MixedEmotions/kibi) can be used for dashboard visualization.
